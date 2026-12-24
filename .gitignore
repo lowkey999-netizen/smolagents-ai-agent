@@ -17,3 +17,6 @@ dist/
 # Editor and IDE
 .vscode/
 .agents/
+
+# Understand-Anything knowledge graph artifacts
+.ua/
